@@ -95,6 +95,29 @@
             margin-top: 40px;
             font-size: 0.9em;
         }
+        .downloads {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 24px;
+        }
+        .downloads a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 12px 20px;
+            border-radius: 10px;
+            background: white;
+            color: #42347c;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 4px 14px #31205133;
+        }
+        .downloads a:hover, .downloads a:focus-visible { text-decoration: underline; }
+        .card .more-games { margin-top: 22px; border-top: 1px solid #e5e4f1; padding-top: 16px; font-size: 0.95em; }
+        .more-games a { color: #5141a0; font-weight: 600; text-decoration: underline; }
     </style>
 </head>
 <body>
@@ -102,6 +125,10 @@
         <div class="header">
             <h1>Math MCQ</h1>
             <p>Sharpen Your Math Skills Daily</p>
+            <div class="downloads">
+                <a href="https://apps.apple.com/app/id6761521526" aria-label="Download Math MCQ for iPhone or iPad on the App Store">Get it on the App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.a_srijanbiswas_b.math" aria-label="Download Maths MCQ for Android on Google Play">Get it on Google Play</a>
+            </div>
         </div>
 
         <div class="links">
@@ -118,6 +145,7 @@
                 <li><strong>Global Leaderboards</strong> — Compete against players worldwide</li>
                 <li><strong>Track Your Progress</strong> — Accuracy, total games, best scores, and more</li>
             </ul>
+            <p class="more-games">Want a quick reflex test? Try <a href="https://play.google.com/store/apps/details?id=com.a_srijanbiswas_b.click_here">Click Here, a free Android game</a>. Tap the words as they move around the screen.</p>
         </div>
 
         <div class="card">
