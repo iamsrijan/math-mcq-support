@@ -104,23 +104,19 @@
         </div>
 
         <div class="card" style="margin-top: 30px;">
-            <p class="effective-date">Updated December 20, 2026</p>
+            <p class="effective-date">Updated December 27, 2026</p>
             <h2>Playing on your device</h2>
             <p>You can play Practice and Challenge without creating an account. Math MCQ keeps local progress, scores, a locally generated player identifier and sound settings on your device. Removing the app clears its local data. Cloud records are managed separately.</p>
             <h2>Optional accounts and leaderboards</h2>
             <p>If you sign up or sign in, Amazon Web Services (AWS) processes your account identifier and sign-in details, including your email address when provided. You can also sign in through Apple or Google. These providers process your sign-in under their own privacy policies.</p>
             <p>Math MCQ uses AWS Cognito for authentication and AWS AppSync and DynamoDB for cloud profiles and scores. Your profile can include a nickname, an account ID, an email address in earlier versions, your answers’ aggregate accuracy, games played, time spent, scores, level progress and dates of play. Signed-in players can see nicknames and game statistics. Use a nickname that does not identify you. Earlier versions may include account email addresses in profile data returned to signed-in clients, even though the leaderboard screen does not display them. Version 2.1 does not add an email address to new leaderboard profiles.</p>
             <p>We use these details for sign-in, saving progress and ranking scores. We do not supply your account email, password or quiz scores to advertising providers for targeting.</p>
-            <h2>Advertising and measurement</h2>
-            <p>Math MCQ uses Unity Ads and Meta Audience Network. Version 2.1 uses Unity LevelPlay to select ads and check ad quality. Depending on the provider and your choices, these services may process the following information to deliver, personalise and measure ads, detect fraud, investigate problems and improve performance.</p>
-            <ul>
-                <li>IP address, approximate location, device or service identifiers, device model, operating system, language and network information.</li>
-                <li>App interactions, ad views, clicks, advertising identifiers when permitted, and purchase or conversion information available to the provider for attribution.</li>
-                <li>Crash reports, performance measurements, other diagnostics and information you submit when reporting an ad.</li>
-            </ul>
-            <p>Providers may link information to a device or user. When tracking is allowed, they may combine it with activity across other companies’ apps and websites to personalise or measure advertising. You can change tracking permission in iOS Settings under Privacy &amp; Security, then Tracking.</p>
-            <h2>Privacy choices in version 2.1</h2>
-            <p>In version 2.1 ads are off by default. Only adults who choose to allow ads in Ad Privacy can receive them. Limited ads are requested by default if you opt in. Personalised ads also require a separate choice and permission to track in iOS. Select Continue without ads to stop new ad requests. Your choices reset when the app restarts. Turning ads off does not erase information a provider has already received. Earlier versions may start advertising services on launch and do not offer this session control.</p>
+            <h2>Optional ads in version 2.1 (build 22)</h2>
+            <p>Ads are off by default. If you are 18 or older, you can open Ad Privacy and select Allow ads this session. You can play without ads. Choose Continue without ads to stop new ad requests. This choice resets when the app restarts.</p>
+            <p>When you opt in, Math MCQ uses Unity LevelPlay and Unity Ads to request contextual ads. This build does not use Meta Audience Network, request permission to track you or use your activity across other companies’ apps and websites to personalise advertising. We set consent for personalised advertising to off and opt out of the sale of personal information before starting the ad service.</p>
+            <p>Unity may process your IP address, approximate location, device or service identifiers, device settings, operating system, network information, app interactions, ad views, clicks, diagnostics and information you submit in an ad report. These data help deliver and measure ads, detect fraud, review ad quality and diagnose technical issues. They may be associated with your device. Turning off ads does not delete data already received by a provider.</p>
+            <h2>Earlier versions and test builds</h2>
+            <p>Older releases may start advertising services at launch and may use Unity Ads and Meta Audience Network. The earlier 2.1 test build 21 offered adults a separate personalised ads choice. If you allowed tracking, providers could use advertising identifiers and combine activity across apps and websites to personalise or measure ads, including available purchase or conversion information. You can manage previous permissions in iOS Settings under Privacy &amp; Security, then Tracking.</p>
             <h2>Children and families</h2>
             <p>In version 2.1 an age check on the device controls access to online leaderboards and advertising. The age you enter is not sent to us or to advertising providers. Children under 13 and players who skip the check can play locally without accessing online leaderboards or ads. Players aged 13 to 17 can use online leaderboards without ads. A parent or guardian can contact us about a child’s data or request removal.</p>
             <h2>Retention and deletion</h2>
